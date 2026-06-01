@@ -329,13 +329,13 @@ fn left_side_line(
         SummaryHintKind::QueueMessage => {
             if let Some(key) = key_hints.queue {
                 line.push_span(key);
-                line.push_span(" to queue message".dim());
+                line.push_span(" to submit/queue message".dim());
             }
         }
         SummaryHintKind::QueueShort => {
             if let Some(key) = key_hints.queue {
                 line.push_span(key);
-                line.push_span(" to queue".dim());
+                line.push_span(" to submit/queue".dim());
             }
         }
     };
@@ -1154,7 +1154,7 @@ const SHORTCUTS: &[ShortcutDescriptor] = &[
             condition: DisplayCondition::Always,
         }],
         prefix: "",
-        label: " to queue message",
+        label: " to submit/queue message",
     },
     ShortcutDescriptor {
         id: ShortcutId::FilePaths,
